@@ -1,0 +1,48 @@
+{
+	"manifest_version": 2.0,
+	"id": "globalhealth",
+	"type": "widget",
+	"name": "Global Health",
+	"namespace": "Globalhealth",
+	"version": "1.0",
+	"author": "Zabbix",
+	"description": "Displays item values as a honeycomb but with squares x)",
+	"url": "web_interface/frontend_sections/dashboards/widgets/honeycomb",
+	"widget": {
+		"size": {
+			"width": 24,
+			"height": 5
+		},
+		"js_class": "CWidgetGlobalhealth",
+		"in": {
+			"hostids": {
+				"type": "_hostids"
+			},
+			"groupids": {
+				"type": "_hostgroupids"
+			}
+		},
+		"out": [
+			{
+				"type": "_hostid"
+			},
+			{
+				"type": "_hostids"
+			},
+			{
+				"type": "_itemid"
+			},
+			{
+				"type": "_itemids"
+			}
+		]
+	},
+	"actions": {
+		"widget.globalhealth.view": {
+			"class": "WidgetView"
+		}
+	},
+	"assets": {
+		"js": ["class.svgglobalhealth.js", "class.widget.js"]
+	}
+}
